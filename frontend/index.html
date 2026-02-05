@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" class="dark-mode">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrono Nexus | Next-Gen Time Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <main class="chrono-container">
+       
+        
+        <!-- Main clock interface -->
+        <div class="clock-display">
+            <!-- Energy core visualization -->
+            <div class="energy-core">
+                <div class="core-inner"></div>
+                <div class="core-glow"></div>
+                <div class="energy-ripple"></div>
+            </div>
+            
+            <!-- Time display -->
+            <div class="time-section">
+                <div class="time-digits">
+                    <div class="digit-group hours">
+                        <span class="digit" id="hour-tens">0</span>
+                        <span class="digit" id="hour-ones">0</span>
+                    </div>
+                    <div class="colon">:</div>
+                    <div class="digit-group minutes">
+                        <span class="digit" id="minute-tens">0</span>
+                        <span class="digit" id="minute-ones">0</span>
+                    </div>
+                    <div class="colon">:</div>
+                    <div class="digit-group seconds">
+                        <span class="digit" id="second-tens">0</span>
+                        <span class="digit" id="second-ones">0</span>
+                    </div>
+                    <div class="ampm" id="ampm">AM</div>
+                </div>
+                
+                <!-- Date display -->
+                <div class="date-display">
+                    <span id="day-name">MONDAY</span>
+                    <span id="date">JAN 01, 2024</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Controls panel -->
+        <div class="controls-panel">
+            <div class="control-group">
+                <button class="control-btn mode-toggle" id="mode-toggle" aria-label="Toggle dark/light mode">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                    <span class="control-tooltip">Theme</span>
+                </button>
+                
+                <button class="control-btn format-toggle active" id="format-toggle" aria-label="Toggle 12/24 hour format">
+                    <span class="format-12">12H</span>
+                    <span class="format-24">24H</span>
+                    <span class="control-tooltip">Time Format</span>
+                </button>
+                
+                <button class="control-btn pulse-control" id="pulse-control" aria-label="Toggle energy pulse animation">
+                    <i class="fas fa-heartbeat"></i>
+                    <span class="control-tooltip">Energy Pulse</span>
+                </button>
+            </div>
+            
+            <div class="time-info">
+                <div class="info-item">
+                    <span class="info-label">ENERGY FLOW</span>
+                    <span class="info-value" id="energy-level">100%</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">TIME ZONE</span>
+                    <span class="info-value" id="time-zone">UTC</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="chrono-footer">
+            <p>MINI PROJECT | TIME AS ENERGY | <span id="live-seconds">00</span>s SYNCED</p>
+        </footer>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
